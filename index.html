@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Storm Launcher — игровая библиотека для Linux.">
+  <title>Storm Launcher</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div class="atmosphere" aria-hidden="true">
+    <svg class="waves waves-top" viewBox="0 0 1440 180" preserveAspectRatio="none">
+      <path d="M-40 75 Q180 25 420 62 T920 76 T1480 105 M-40 88 Q180 38 420 75 T920 89 T1480 118 M-40 101 Q180 51 420 88 T920 102 T1480 131 M-40 114 Q180 64 420 101 T920 115 T1480 144"/>
+    </svg>
+    <img class="accent play" src="./assets/Play.svg" alt="" aria-hidden="true">
+    <img class="accent plus" src="./assets/Plus.svg" alt="" aria-hidden="true">
+    <img class="accent plus-second" src="./assets/Plus.svg" alt="" aria-hidden="true">
+    <img class="accent grid" src="./assets/Library.svg" alt="" aria-hidden="true">
+    <svg class="waves waves-bottom" viewBox="0 0 1440 220" preserveAspectRatio="none">
+      <path d="M-30 75 Q210 170 440 105 T960 135 T1470 18 M-30 86 Q210 181 440 116 T960 146 T1470 29 M-30 97 Q210 192 440 127 T960 157 T1470 40 M-30 108 Q210 203 440 138 T960 168 T1470 51"/>
+    </svg>
+  </div>
+  <main class="container">
+    <header class="hero">
+      <section class="intro" aria-labelledby="title">
+        <!-- Replace ./assets/Storm Launcher Logo.svg with the final logo if needed. -->
+        <img class="logo" src="./assets/Storm Launcher Logo.svg" alt="Логотип Storm Launcher" width="100" height="100">
+        <p class="version">Version 0.1-alpha</p>
+        <h1 id="title">Storm Launcher</h1>
+        <p class="subtitle">Соберите всю свою библиотеку игр на Linux</p>
+      </section>
+      <nav class="actions" aria-label="Скачать и исходный код">
+        <div class="downloads">
+          <!-- Replace OWNER, REPO, TAG and filenames with actual GitHub Release values. -->
+          <a class="button primary" href="https://github.com/OWNER/REPO/releases/download/TAG/storm-launcher.deb">
+            <img class="button-icon" src="./assets/Download.svg" alt="" aria-hidden="true">
+            Скачать DEB-пакет
+          </a>
+          <a class="button primary" href="https://github.com/OWNER/REPO/releases/download/TAG/storm-launcher.rpm">
+            <img class="button-icon" src="./assets/Download.svg" alt="" aria-hidden="true">
+            Скачать RPM-пакет
+          </a>
+        </div>
+        <!-- Replace OWNER/REPO with the GitHub repository. -->
+        <a class="button secondary" href="https://github.com/OWNER/REPO">
+          <img class="button-icon" src="./assets/GitHub.svg" alt="" aria-hidden="true">
+          Исходный код
+        </a>
+      </nav>
+    </header>
+    <section class="preview" aria-label="Предпросмотр приложения">
+      <!-- Replace ./assets/preview.png with the latest app screenshot. -->
+      <img src="./assets/preview.png" alt="Библиотека игр в интерфейсе Storm Launcher" width="1231" height="694">
+    </section>
+  </main>
+</body>
+</html>
