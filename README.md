@@ -4,7 +4,7 @@
 
 ## Ссылки
 
-- Репозиторий приложения: `https://github.com/<user>/storm-launcher`
+- Репозиторий приложения: `https://github.com/NSmolyakov/storm-launcher`
 - Релизы (`.deb`, `.rpm`, `AppImage`, `SHA256SUMS.txt`): `https://github.com/<user>/storm-launcher/releases`
 
 ## Структура
