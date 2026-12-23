@@ -10,14 +10,21 @@
 <body>
   <div class="atmosphere" aria-hidden="true">
     <svg class="waves waves-top" viewBox="0 0 1440 180" preserveAspectRatio="none">
-      <path d="M-40 75 Q180 25 420 62 T920 76 T1480 105 M-40 88 Q180 38 420 75 T920 89 T1480 118 M-40 101 Q180 51 420 88 T920 102 T1480 131 M-40 114 Q180 64 420 101 T920 115 T1480 144"/>
+      <g class="wave-layer wave-layer-far">
+        <path d="M-80 75 Q180 25 420 62 T920 76 T1520 105 M-80 88 Q180 38 420 75 T920 89 T1520 118"/>
+      </g>
+      <g class="wave-layer wave-layer-near">
+        <path d="M-80 101 Q180 51 420 88 T920 102 T1520 131 M-80 114 Q180 64 420 101 T920 115 T1520 144"/>
+      </g>
     </svg>
     <img class="accent play" src="./assets/Play.svg" alt="" aria-hidden="true">
     <img class="accent plus" src="./assets/Plus.svg" alt="" aria-hidden="true">
     <img class="accent plus-second" src="./assets/Plus.svg" alt="" aria-hidden="true">
     <img class="accent grid" src="./assets/Library.svg" alt="" aria-hidden="true">
     <svg class="waves waves-bottom" viewBox="0 0 1440 220" preserveAspectRatio="none">
-      <path d="M-30 75 Q210 170 440 105 T960 135 T1470 18 M-30 86 Q210 181 440 116 T960 146 T1470 29 M-30 97 Q210 192 440 127 T960 157 T1470 40 M-30 108 Q210 203 440 138 T960 168 T1470 51"/>
+      <g class="wave-layer wave-layer-bottom">
+        <path d="M-80 75 Q210 170 440 105 T960 135 T1520 18 M-80 86 Q210 181 440 116 T960 146 T1520 29 M-80 97 Q210 192 440 127 T960 157 T1520 40 M-80 108 Q210 203 440 138 T960 168 T1520 51"/>
+      </g>
     </svg>
   </div>
   <main class="container">
@@ -28,14 +35,52 @@
         <h1 id="title">Storm Launcher</h1>
         <p class="subtitle">Соберите всю свою библиотеку игр на Linux</p>
       </section>
-      <nav class="actions" aria-label="Скачать и исходный код">
-        <p>Релиз запланирован на 25 декабря</p>
-        <div class="downloads">
-      </nav>
+
+        <!-- Вставить Nav-блок сюда -->
+         <p>Релиз лаунчера: 25 декабря </p>
+
     </header>
     <section class="preview" aria-label="Предпросмотр приложения">
-      <!-- App screenshot. -->
       <img src="./assets/preview.png" alt="Библиотека игр в интерфейсе Storm Launcher" width="1231" height="694">
+    </section>
+    <section class="features" id="features" aria-labelledby="features-title">
+      <p class="eyebrow">Возможности</p>
+      <h2 id="features-title">Всё нужное для запуска игр на Linux</h2>
+      <p class="section-subtitle">Общие источники, выбор совместимости и быстрый старт в одном окне.</p>
+      <div class="feature-grid">
+        <article class="feature-card">
+          <div class="feature-heading">
+            <span class="feature-icon" aria-hidden="true"><img src="./assets/Second Section-1.svg" alt="" width="24" height="24"></span>
+            <span class="feature-number">01</span>
+          </div>
+          <h3>Общий каталог</h3>
+          <p>Собирает игры из разных источников в одном списке — без дублей и лишних переключений.</p>
+        </article>
+        <article class="feature-card">
+          <div class="feature-heading">
+            <span class="feature-icon" aria-hidden="true"><img src="./assets/Second Section-2.svg" alt="" width="24" height="24"></span>
+            <span class="feature-number">02</span>
+          </div>
+          <h3>Слой совместимости</h3>
+          <p>Даёт возможность подбирать нужное окружение для различных Windows-сборок.</p>
+        </article>
+        <article class="feature-card">
+          <div class="feature-heading">
+            <span class="feature-icon" aria-hidden="true"><img src="./assets/Second Section-3.svg" alt="" width="24" height="24"></span>
+            <span class="feature-number">03</span>
+          </div>
+          <h3>Быстрое добавление</h3>
+          <p>Укажите установщик или исполняемый файл через проводник — лаунчер определит платформу и подключит игру.</p>
+        </article>
+        <article class="feature-card">
+          <div class="feature-heading">
+            <span class="feature-icon" aria-hidden="true"><img src="./assets/Second Section-4.svg" alt="" width="24" height="24"></span>
+            <span class="feature-number">04</span>
+          </div>
+          <h3>Тихий фон и стек</h3>
+          <p>Tauri v2, Rust и Vue 3: быстрый отклик, поиск, фильтры и аккуратный уход в трей.</p>
+        </article>
+      </div>
     </section>
   </main>
 </body>
