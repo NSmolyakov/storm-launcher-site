@@ -131,6 +131,7 @@ h1 {
   margin-top: 42px;
   overflow: hidden;
   border-radius: 12px;
+  border: 1px solid #7C7979;
   box-shadow: 0 18px 48px #080e1b55;
 }
 .preview img { display: block; width: 100%; height: auto; }
@@ -140,10 +141,22 @@ h1 {
   scroll-margin-top: 24px;
 }
 .eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 12px;
   margin: 0 0 10px;
   color: var(--muted);
   font-size: 14px;
 }
+
+.eyebrow::before, .eyebrow::after {
+  content: "";
+  width: 20px;
+  height: 1px;
+  background: currentColor;
+  opacity: .35;
+}
+
 h2 {
   margin: 0;
   font-size: clamp(28px, 3vw, 42px);
