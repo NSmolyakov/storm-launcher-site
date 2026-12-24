@@ -54,10 +54,6 @@ body {
   object-fit: contain;
   opacity: .58;
 }
-.play { top: 23%; left: 10%; }
-.plus { top: 17%; right: 10%; }
-.plus-second {bottom: 20%; left: 14%;}
-.grid { bottom: 24%; right: 16%; }
 .container {
   position: relative;
   width: min(1100px, calc(100% - 64px));
