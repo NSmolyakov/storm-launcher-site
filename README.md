@@ -2,8 +2,8 @@
 Статичный лендинг для **Storm Launcher** (`0.1.0-alpha`) — десктопного лаунчера для объединения библиотеки игр на Linux.
 
 ## Ссылки
-- [Репозиторий приложения](https://github.com/NSmolyakov/storm-launcher):
-- [Сборка DEB и RPM](https://github.com/NSmolyakov/storm-launcher/releases)`
+- [Репозиторий приложения](https://github.com/NSmolyakov/storm-launcher)
+- [Сборка DEB и RPM](https://github.com/NSmolyakov/storm-launcher/releases)
 
 ## Структура
 - `index.html` — разметка страницы
