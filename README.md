@@ -3,7 +3,7 @@
 
 ## Ссылки
 - [Репозиторий приложения](https://github.com/NSmolyakov/storm-launcher)
-- [Сборка DEB и RPM](https://github.com/NSmolyakov/storm-launcher/releases)
+- [Релиз](https://github.com/NSmolyakov/storm-launcher/releases)
 
 ## Структура
 - `index.html` — разметка страницы
