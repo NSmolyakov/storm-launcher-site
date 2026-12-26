@@ -186,16 +186,14 @@ h2 {
 }
 .feature-icon {
   display: grid;
-  width: 34px;
-  height: 34px;
+  width: 48px;
+  height: 48px;
   place-items: center;
-  border: 1px solid #65748b;
-  border-radius: 4px;
   color: #b8d5ff;
   font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
   font-size: 12px;
 }
-.feature-icon img { display: block; width: 24px; height: 24px; }
+.feature-icon img { display: block; width: 48px; height: 48px; }
 .feature-number {
   color: #91a0b3;
   font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
