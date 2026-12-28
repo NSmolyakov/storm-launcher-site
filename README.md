@@ -1,5 +1,6 @@
 # Storm Launcher — Landing Page
 Статичный лендинг для **Storm Launcher** (`0.1.0-alpha`) — десктопного лаунчера для объединения библиотеки игр на Linux.
+[Сайт проекта](https://storm-launcher.web.app/)
 
 ## Ссылки
 - [Репозиторий приложения](https://github.com/NSmolyakov/storm-launcher)
